@@ -23,6 +23,11 @@ public class VariableTypes {
 		System.out.println("The value for addition: " +num3);
 	}
 	
+	public static void total() {
+		
+		
+	}
+	
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		
@@ -30,6 +35,9 @@ public class VariableTypes {
 		obj.add(10,20);  // passing the parameter
 		obj.display("Welcome");
 		obj.sub();  // method without parameter
+		total();  // When calling the static method in same class
+		VariableTypes.total();  // When calling the static method in different class
+		
 
 	}
 
