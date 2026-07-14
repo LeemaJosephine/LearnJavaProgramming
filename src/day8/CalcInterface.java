@@ -2,6 +2,8 @@ package day8;
 
 public interface CalcInterface {
 
+	public static final int a = 0;
+	
 	public void mod();
 	
 	void tan();
