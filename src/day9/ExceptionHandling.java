@@ -6,6 +6,7 @@ import java.io.FileOutputStream;
 import java.io.FileReader;
 import java.util.Scanner;
 
+
 public class ExceptionHandling {
 
 	public void calculate() {
@@ -34,10 +35,12 @@ public class ExceptionHandling {
 		
 		// Unchecked Exception
 		try {
-			
+			System.exit(0);  // this will terminate the program
+			// Opening a file
 			arrElement = arr[2];  // ArrayIndexOutOfBoundsException
 			result = a/b;  // ArithemeticException
 			strlength = name.length();
+			
 			
 		} catch(ArithmeticException e) {
 			
@@ -50,7 +53,10 @@ public class ExceptionHandling {
 			
 			System.out.println("Used to catch other exception that occurs apart from the one specified");
 			//e.printStackTrace();  // will print the exception
+		} finally {
+			System.out.println("Iam finally block, I will be executed.");
 		}
+		
 		
 		System.out.println("The result is: " +result);
 		System.out.println("The array element is: "+arrElement);
@@ -58,6 +64,8 @@ public class ExceptionHandling {
 		System.out.println("End of Program");
 		
 	}
+	
+	
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 
